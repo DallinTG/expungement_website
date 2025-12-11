@@ -1,0 +1,82 @@
+.flex {
+    display: flex;
+}
+.col {
+    flex-direction: column;
+}
+.row {
+    flex-direction: row;
+}
+.j_cen {
+    justify-content: center;
+}
+.a_cen {
+    align-items: center;
+}
+.cen {
+    justify-content: center;
+    align-items: center;
+}
+.cen_cen:first-child > div { margin-right: auto; }
+.cen_cen:last-child  > div { margin-left: auto; }
+.j_left {
+    justify-content: left;
+}
+.j_right {
+    justify-content: right;
+}
+.space_a{
+    justify-content: space-around;
+}
+.space_e{
+    justify-content: space-evenly;
+}
+.space_b{
+    justify-content: space-between;
+}
+.bg_c_main{
+    background-color: var(--main-color);
+}
+.right_alin {
+  margin-left: auto;
+}
+.left_alin {
+  margin-right: auto; 
+}
+.flex_1{
+    flex: 1;
+}
+
+.p1{
+    padding: .25rem;
+}
+.p2{
+    padding: .5rem;
+}
+.p3{
+    padding: .75rem;
+}
+.p4{
+    padding: 1rem;
+}
+
+.tp1{
+    padding-bottom: .25rem;
+}
+.tp2{
+    padding-top: .5rem;
+}
+.tp3{
+    padding-top: .75rem;
+}
+.tp4{
+    padding-top: 1rem;
+}
+
+.rp4{
+    padding-right: 1rem;
+}
+
+.lp4{
+    padding-left: 1rem;
+}
